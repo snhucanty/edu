@@ -1,0 +1,27 @@
+# IT 140 Module Three Assignment
+# Paycheck Calculator Pseudocode Template
+#
+# Replace every TODO prompt with your own pseudocode.
+# Keep this file in .pseudo format for submission.
+#
+# Your finished pseudocode should represent the same logic as your flowchart.
+# Use clear indentation and ALLCAPS pseudocode keywords, such as GET (input),
+# PUT (output), LET (assignment), IF, ELSE, and ENDIF where they fit your design.
+
+START paycheck_calculator
+
+    GET Hours
+
+    IF Hours > 40
+        LET Pay = (40 * 20) + ((Hours - 40) * 30)
+    ELSE
+        LET Pay = Hours * 20
+    ENDIF
+
+    PUT Pay
+
+END paycheck_calculator
+
+
+# === References ===
+# Assisted by Google AI (Gemini) for tutoring and step-by-step guidance.
