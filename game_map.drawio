@@ -1,0 +1,55 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="kNhe0wv46gdqF_hBKcHu">
+    <mxGraphModel dx="1120" dy="749" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="HQtnHxXgfVlHYs5hkVsc-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Execution Desk&lt;br&gt;Start (0 Inventory)" vertex="1">
+          <mxGeometry height="70" width="180" x="10" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="HQtnHxXgfVlHYs5hkVsc-2" parent="1" style="shape=doubleArrow;whiteSpace=wrap;html=1;" value="E/W" vertex="1">
+          <mxGeometry height="60" width="100" x="190" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="HQtnHxXgfVlHYs5hkVsc-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Setup (Room)&lt;br&gt;Item (Strategy)" vertex="1">
+          <mxGeometry height="70" width="180" x="290" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="HQtnHxXgfVlHYs5hkVsc-4" parent="1" style="shape=doubleArrow;whiteSpace=wrap;html=1;" value="E/W" vertex="1">
+          <mxGeometry height="60" width="100" x="470" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="HQtnHxXgfVlHYs5hkVsc-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Asset (Room)&lt;br&gt;Item (Ticker/Asset)" vertex="1">
+          <mxGeometry height="70" width="180" x="570" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="HQtnHxXgfVlHYs5hkVsc-6" parent="1" style="shape=doubleArrow;whiteSpace=wrap;html=1;" value="E/W" vertex="1">
+          <mxGeometry height="60" width="100" x="750" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="HQtnHxXgfVlHYs5hkVsc-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Market Direction&lt;br&gt;Item (Volume/Liquidity)" vertex="1">
+          <mxGeometry height="70" width="180" x="850" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="HQtnHxXgfVlHYs5hkVsc-8" parent="1" style="shape=doubleArrow;direction=south;whiteSpace=wrap;html=1;" value="N/S" vertex="1">
+          <mxGeometry height="100" width="80" x="900" y="85" as="geometry" />
+        </mxCell>
+        <mxCell id="HQtnHxXgfVlHYs5hkVsc-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Position Sizing&lt;br&gt;Item (Stamina)" vertex="1">
+          <mxGeometry height="70" width="180" x="850" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="HQtnHxXgfVlHYs5hkVsc-10" parent="1" style="shape=doubleArrow;whiteSpace=wrap;html=1;" value="E/W" vertex="1">
+          <mxGeometry height="60" width="100" x="750" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="HQtnHxXgfVlHYs5hkVsc-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Discipline (Room)&lt;br&gt;Item (Ideal Entry)" vertex="1">
+          <mxGeometry height="70" width="180" x="570" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="HQtnHxXgfVlHYs5hkVsc-12" parent="1" style="shape=doubleArrow;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="60" width="100" x="470" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="HQtnHxXgfVlHYs5hkVsc-13" parent="1" style="shape=doubleArrow;direction=south;whiteSpace=wrap;html=1;" value="N/S" vertex="1">
+          <mxGeometry height="100" width="80" x="620" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="HQtnHxXgfVlHYs5hkVsc-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Riding Momentum&lt;br&gt;Item (Capital)" vertex="1">
+          <mxGeometry height="70" width="180" x="570" y="355" as="geometry" />
+        </mxCell>
+        <mxCell id="HQtnHxXgfVlHYs5hkVsc-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Exit (Room)&lt;br&gt;Villain: M. Patience" vertex="1">
+          <mxGeometry height="70" width="180" x="290" y="185" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
